@@ -1,0 +1,21 @@
+# Deps
+/_build/
+/deps/
+/priv/plts/
+
+# Build artifacts
+*.ipa
+*.xcarchive
+build/
+
+# Secrets
+.env
+*.p8
+*.p12
+*.mobileprovision
+
+# Fly generated
+/fly_secret_key_base
+
+# macOS
+.DS_Store
